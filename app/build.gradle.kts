@@ -5,6 +5,7 @@ plugins {
   alias(libs.plugins.android.application)
   alias(libs.plugins.kotlin.compose)
   alias(libs.plugins.kotlin.serialization)
+  alias(libs.plugins.ksp)
 }
 
 val localProperties = Properties()
@@ -50,6 +51,7 @@ android {
 }
 
 dependencies {
+  implementation(libs.androidx.compose.ui.text)
   implementation(libs.androidx.core.ktx)
   implementation(libs.androidx.lifecycle.runtime.ktx)
   implementation(libs.androidx.activity.compose)
@@ -61,6 +63,7 @@ dependencies {
 
   implementation(libs.androidx.navigation3.runtime)
   implementation(libs.androidx.navigation3.ui)
+  implementation(libs.firebase.crashlytics.buildtools)
   implementation(libs.kotlinx.serialization.core)
   implementation(libs.coil.compose)
   implementation(libs.coil.network.okhttp)
@@ -78,4 +81,10 @@ dependencies {
   androidTestImplementation(libs.androidx.compose.ui.test.junit4)
   debugImplementation(libs.androidx.compose.ui.tooling)
   debugImplementation(libs.androidx.compose.ui.test.manifest)
+  implementation("androidx.navigation:navigation-compose:2.9.8")
+  implementation("io.coil-kt:coil-compose:2.6.0")
+  implementation("androidx.compose.material:material-icons-extended:1.7.8")
+  implementation(libs.room.runtime)
+  implementation(libs.room.ktx)
+  ksp(libs.room.compiler)
 }

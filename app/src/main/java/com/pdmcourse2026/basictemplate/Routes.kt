@@ -1,10 +1,8 @@
 package com.pdmcourse2026.basictemplate
 
-import androidx.navigation3.runtime.NavKey
-import kotlinx.serialization.Serializable
-
-sealed class Routes : NavKey {
-  @Serializable
-  data object Home : Routes()
-
+sealed class Screen(val route: String) {
+  object Vote : Screen("vote_screen")
+  object Results : Screen("results_screen")
+  object MassVote : Screen("mass_vote_screen")
+  object MassResults : Screen("mass_results_screen")
 }
