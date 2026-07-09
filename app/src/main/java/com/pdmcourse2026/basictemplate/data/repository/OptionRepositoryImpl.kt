@@ -1,6 +1,7 @@
 package com.pdmcourse2026.basictemplate.data.repository
 
 import com.pdmcourse2026.basictemplate.data.database.dao.OptionDao
+import com.pdmcourse2026.basictemplate.data.database.entities.OptionEntity
 import com.pdmcourse2026.basictemplate.data.database.entities.toModel
 import com.pdmcourse2026.basictemplate.data.model.Option
 import com.pdmcourse2026.basictemplate.data.model.toEntity

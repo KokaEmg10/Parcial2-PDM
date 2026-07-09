@@ -14,7 +14,7 @@ object KtorClient {
   private const val BASE_URL = "https://qjcxdvfzyseuvezacxsd.supabase.co/functions/v1/rankeuca/"
   private const val API_KEY = "a2575846-e593-459c-b263-a06318840538"
 
-  val httpClient = +HttpClient {
+  val httpClient = HttpClient {
     install(ContentNegotiation) {
       json(Json {
         ignoreUnknownKeys = true

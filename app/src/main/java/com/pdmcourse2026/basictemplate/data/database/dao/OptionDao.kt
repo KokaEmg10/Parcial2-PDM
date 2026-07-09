@@ -22,4 +22,5 @@ interface OptionDao {
 
     @Query("UPDATE options SET votes = :votes WHERE id = :id")
     suspend fun updateVotes(id: Int, votes: Int)
+    fun getOptionsForQuestion(questionId: Int)
 }
